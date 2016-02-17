@@ -43,12 +43,18 @@ The folowing items are unsed in conjunction with owl:Restriction:
 * owl:onDataRange
 * owl:onClass
 
+owl:FunctionalProperty is equivalent to owl:minCardinality=0 and owl:maxCardinality=1
+
 ## owl:oneOf
 
 owl:oneOf is used to provided convertion from/to C++ enum type.
 
-## owl:domain
+## rdfs:domain
 
+When a domain is specified to a property, the appropriate getter/setter are generated only for the appropriate C++ class. owl:unionOf can be used so that getters/setters are generated for more than one class.
+
+## rdfs:range
+Is used to specify a default data type for a property. The getters/setters will use the corresponding C++ object or C++ data type.
 
 ##owl:hasKey
 
