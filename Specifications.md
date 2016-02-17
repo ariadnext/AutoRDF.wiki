@@ -23,11 +23,9 @@ It allows easier support for OWL multiple inheritance, which is known to have sh
 
 ## Properties
 
-Each owl:DatatypeProperty generates C++ getters and setters. Per default properties are attached to the builtin owl::Thing class.
-
-## owl:ObjectProperty
-
-Each Object property generates C++ getters and setters. Per default properties are attached to the builtin owl::Thing class.
+Each property generates C++ getters and setters. Per default properties are attached to the builtin owl::Thing class.
+Data properties use as data container a generic ProvertyValue class that inherits std::string, or directly the builtin C++ types when data type information is available in the ontology (see below)
+Object properties use as container a owl::Thing Object, unless a more precise resource restriction has been set in the ontology (see below)
 
 ## owl:subClassOf
 
@@ -54,7 +52,7 @@ owl:oneOf is used to provided convertion from/to C++ enum type.
 
 ##owl:hasKey
 
-For each key we generated a static method for the class that makes it easy to load item from the triple store
+For each key we generate a static method for the class that makes it easy to load item from the triple store
 
 # Documentation generation
 AutoRDF extracts the following annotations and converts them to doxygen format:
