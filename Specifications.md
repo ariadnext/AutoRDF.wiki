@@ -8,7 +8,7 @@ AutoRDF objects are implicitly shared when copied. A clone() method is provided 
 ## Support for anonymous resources
 Per default anonymous resourced are created for C++ objects. If a constructor which take as first parameter an IRI can be used to create named resources.
 
-# Data types handling
+## Data types handling
 rdf:type is written for newly created objects, and is used when reading back objects to check that C++ type is compatible with underlying RDF ressource.
 
 #OWL and RDFS coverage
