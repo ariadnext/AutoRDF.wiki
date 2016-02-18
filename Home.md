@@ -8,7 +8,7 @@ AutoRDF contains:
  - autordf library that is a C++ layer on top of Redland to provide easier manipulation of RDF datasets, as well as a generic RDF Object class
  - autordf-ontology library that parses a RDFS or OWL ontology and generates an internal representation
  - autordfcodegen: A tool on top of autordf-ontology to generate C++ proxy code
- - autordfxmi: A tool on top of autordf-ontology to generate a partial UML representation of 
+ - autordfxmi: A tool on top of autordf-ontology to generate a partial UML representation
 
 # Requirements
 AutoRDF is based upon Redland library found at http://librdf.org/
