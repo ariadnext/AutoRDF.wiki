@@ -1,4 +1,4 @@
-This page shows you how to started with AutoRDF.
+This page shows you how to get started with AutoRDF
 
 #Compiling from source on Debian or Ubuntu
 
