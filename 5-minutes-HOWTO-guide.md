@@ -13,10 +13,8 @@ If not we suggest you start playing with some existing ontology such as FOAF, av
 
 # Start generating generating code
 
-```shell
     fchevalier@ganymede:/tmp/test$ autordfcodegen 20140114.rdf 
     No prefix found for class http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing namespace, ignoring
     Class http://xmlns.com/foaf/0.1/Person has unreachable ancesto http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing, ignoring ancestor
     Property http://xmlns.com/foaf/0.1/based_near refers to unreachable rdfs class     http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing, skipping
     Property http://xmlns.com/foaf/0.1/focus refers to unreachable rdfs class http://www.w3.org/2004/02/skos/core#Concept, skipping
-```
