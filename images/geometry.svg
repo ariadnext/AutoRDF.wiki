@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Bouml (http://bouml.free.fr/) -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="1152" height="669" version="1.1" xmlns="http://www.w3.org/2000/svg">
+<g>
+	<text font-family="Helvetica" font-size="9" fill="#000000" xml:space="preserve" x="42" y="37">bottomRight</text>
+</g>
+<g>
+	<text font-family="Helvetica" font-size="9" fill="#000000" xml:space="preserve" x="113" y="146">topLeft</text>
+</g>
+<g>
+	<rect fill="#cbcbcb" stroke="none" stroke-opacity="1" x="81" y="129" width="3" height="65" />
+	<rect fill="#cbcbcb" stroke="none" stroke-opacity="1" x="45" y="191" width="39" height="3" />
+	<rect fill="#ffffc0" stroke="black" stroke-width="1" stroke-opacity="1" x="41" y="125" width="40" height="66" />
+	<text font-family="Helvetica" font-size="9" fill="#000000" xml:space="preserve" font-weight="bold" text-anchor="middle" x="61" y="136">Point</text>
+	<line stroke="black" stroke-opacity="1" x1="41" y1="145" x2="81" y2="145" />
+	<text font-family="Helvetica" font-size="9" fill="#000000" xml:space="preserve" x="45" y="156">x</text>
+	<text font-family="Helvetica" font-size="9" fill="#000000" xml:space="preserve" x="45" y="174">y</text>
+	<line stroke="black" stroke-opacity="1" x1="41" y1="183" x2="81" y2="183" />
+</g>
+<g>
+	<rect fill="#cbcbcb" stroke="none" stroke-opacity="1" x="186" y="32" width="3" height="35" />
+	<rect fill="#cbcbcb" stroke="none" stroke-opacity="1" x="124" y="64" width="65" height="3" />
+	<rect fill="#ffffc0" stroke="black" stroke-width="1" stroke-opacity="1" x="120" y="28" width="66" height="36" />
+	<text font-family="Helvetica" font-size="9" fill="#000000" xml:space="preserve" font-weight="bold" text-anchor="middle" x="153" y="39">Rectangle</text>
+	<line stroke="black" stroke-opacity="1" x1="120" y1="48" x2="186" y2="48" />
+	<line stroke="black" stroke-opacity="1" x1="120" y1="56" x2="186" y2="56" />
+</g>
+<g>
+	<line stroke="black" stroke-opacity="1" x1="119" y1="48" x2="63" y2="48" />
+</g>
+<g>
+	<line stroke="black" stroke-opacity="1" x1="155" y1="68" x2="155" y2="159" />
+</g>
+<g>
+	<line stroke="black" stroke-opacity="1" x1="85" y1="159" x2="91" y2="165" />
+	<line stroke="black" stroke-opacity="1" x1="85" y1="159" x2="91" y2="153" />
+	<line stroke="black" stroke-opacity="1" x1="155" y1="159" x2="85" y2="159" />
+</g>
+<g>
+	<line stroke="black" stroke-opacity="1" x1="63" y1="124" x2="69" y2="118" />
+	<line stroke="black" stroke-opacity="1" x1="63" y1="124" x2="57" y2="118" />
+	<line stroke="black" stroke-opacity="1" x1="63" y1="48" x2="63" y2="124" />
+</g>
+</svg>
