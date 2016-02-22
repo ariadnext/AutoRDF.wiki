@@ -3,6 +3,8 @@ AutoRDF is a framework that makes it easy to manipulate concepts described in We
 
 It abstracts away most of the complexity of OWL/RDF technologies, and makes it easy for the developer to concentrate on its business logic with familiar C++ objects rather than on how its data is read from or written to persistent storage.
 
+![](https://github.com/ariadnext/AutoRDF.wiki.git/images/geometry.svg)
+
 # Content
 AutoRDF contains:
  - autordf library that is a C++ layer on top of Redland to provide easier manipulation of RDF datasets, as well as a generic RDF Object class
