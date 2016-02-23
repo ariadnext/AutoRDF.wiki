@@ -24,6 +24,7 @@ If not we suggest you start playing with some existing ontology such as FOAF, av
     #include <autordf/Factory.h>
 
     #include <foaf/foaf.h>
+    #include <owl/owl.h>
 
     int main(int argc, char ** argv) {
         autordf::Factory f;
@@ -38,9 +39,18 @@ If not we suggest you start playing with some existing ontology such as FOAF, av
         auto personList = foaf::Person::find();
 
         for ( const foaf::Person& person : personList ) {
-            std::cout << "Found " << person.nameList() << std::endl;
+            std::cout << person.nameList(); 
+            if ( person.mboxList().size()  ) {
+                std::cout << " {";
+                for ( const owl::Thing& th: person.mboxList() ) {
+                    std::cout << th.iri() << ", ";
+                }
+                std::cout << " }";
+            }
+            std::cout << std::endl;
         }
     }
+
 
 # Compile the whole thing
 
