@@ -44,4 +44,4 @@ If not we suggest you start playing with some existing ontology such as FOAF, av
 
 # Compile the whole thing
 
-    clang++ -std=c++11 -I. -I/usr/local/include main.cpp RdfTypeInfo.cpp AllInOne.cpp -lautordf -o main
+    clang++ -std=c++11 -I. -I/usr/local/include main.cpp AllInOne.cpp -lautordf -o main
