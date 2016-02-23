@@ -15,9 +15,14 @@ If not we suggest you start playing with some existing ontology such as FOAF, av
 
     fchevalier@ganymede:/tmp/test$ autordfcodegen -a 20140114.rdf 
     No prefix found for class http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing namespace, ignoring
-    Class http://xmlns.com/foaf/0.1/Person has unreachable ancesto http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing, ignoring ancestor
+    Class http://xmlns.com/foaf/0.1/Person has unreachable ancestor http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing, ignoring ancestor
     Property http://xmlns.com/foaf/0.1/based_near refers to unreachable rdfs class     http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing, skipping
     Property http://xmlns.com/foaf/0.1/focus refers to unreachable rdfs class http://www.w3.org/2004/02/skos/core#Concept, skipping
+
+Some warnings are printed on the output. 
+  - "No prefix found for class" means there is no prefix declared for this class IRI. AutoRDF requires a prefix, as it will use it as C++ namespace.
+  - "Class CCCC has unreachable ancestor" means that an OWL class refers to another OWL class for which we have no definition. This case is handled by ignoring the parent/child relationship
+  - "Property PPPP refers to unreachable rdfs class CCCC, skipping" means that accessors will not be generated for this class, as we have no information about that class.
 
 # Write your first program
 
@@ -55,9 +60,9 @@ If not we suggest you start playing with some existing ontology such as FOAF, av
 
     clang++ -std=c++11 -I. -I/usr/local/include main.cpp AllInOne.cpp -lautordf -o main
 
-# Test the example
+# Run the example
 
-    (wheezy-amd64)fchevalier@ganymede:/tmp/test$ ./example <autordf source dir>/src/autordf/unittests/foafExample.rdf
+    fchevalier@ganymede:/tmp/test$ ./example <autordf source dir>/src/autordf/unittests/foafExample.rdf
     Jimmy Criket
     Angela Beesley
     Jimmy Wales {mailto:jwales@bomis.com,  }
