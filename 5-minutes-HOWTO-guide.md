@@ -55,7 +55,7 @@ If not we suggest you start playing with some existing ontology such as FOAF, av
 
     clang++ -std=c++11 -I. -I/usr/local/include main.cpp AllInOne.cpp -lautordf -o main
 
-# Compile the whole thing
+# Test the example
 
     (wheezy-amd64)fchevalier@ganymede:/tmp/test$ ./example <autordf source dir>/src/autordf/unittests/foafExample.rdf
     Jimmy Criket
