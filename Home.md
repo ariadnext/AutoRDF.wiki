@@ -18,3 +18,7 @@ AutoRDF is based upon Redland library found at http://librdf.org/
 # Compatibility
 AutoRDF should work on any platform where a C++11 compilter is found, and where boost is supported.
 Currently only Linux/Clang 3.5 is tested, but soon it will be ready for iOS/Android as well.
+
+# Video introduction
+
+[![AutoRDF introduction video](http://img.youtube.com/vi/_4wxP7Qxt0kA/0.jpg)](https://youtu.be/_4wxP7Qxt0kA)
