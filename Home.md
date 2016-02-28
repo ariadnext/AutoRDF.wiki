@@ -1,2 +1,2 @@
-[[5-minutes-HOWTO-guide](pwet)]
-[[Specifications]]
+[5 minutes demo guide](5-minutes-HOWTO-guide)
+[Specifications ](Specifications)
