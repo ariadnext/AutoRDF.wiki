@@ -1,1 +1,1 @@
-[[5 minutes demo]]
+[[5-minutes-HOWTO-guide]]
